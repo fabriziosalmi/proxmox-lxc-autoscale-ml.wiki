@@ -1,0 +1,1 @@
+LXC AutoScale ML · [Documentation](https://fabriziosalmi.github.io/proxmox-lxc-autoscale-ml/) · [Issues](https://github.com/fabriziosalmi/proxmox-lxc-autoscale-ml/issues) · MIT · The API runs as root: bind it to localhost
